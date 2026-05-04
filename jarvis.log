@@ -1,0 +1,350 @@
+2026-05-04 20:36:45,296 - google_auth_oauthlib.flow - INFO - "GET /?state=oyq6UrC73WcuOsw90xbJQ13uAsyw9y&iss=https://accounts.google.com&code=4/0AeoWuM8_FcgSSQxPAseBFJwOUfLCPMGV77YQbUgaMOYg6Za6oC2HABMlbxYgO9VC57bamA&scope=https://www.googleapis.com/auth/calendar.readonly HTTP/1.1" 200 65
+2026-05-04 20:36:46,506 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:38:37,608 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:41:19,381 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:41:19,384 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 20:42:56,604 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:42:56,607 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 20:43:40,600 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:43:40,602 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 20:43:44,448 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getMe "HTTP/1.1 200 OK"
+2026-05-04 20:43:44,450 - telegram.ext.Application - INFO - Application started
+2026-05-04 20:43:44,534 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/deleteWebhook "HTTP/1.1 200 OK"
+2026-05-04 20:43:54,783 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:43:57,761 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:43:58,328 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 20:44:05,307 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:44:12,014 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:44:12,405 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 20:44:15,082 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:15,084 - ai_service - ERROR - HTTP қатесі mistralai/mistral-7b-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:16,276 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:16,277 - ai_service - ERROR - HTTP қатесі mistralai/mistral-7b-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:17,366 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:17,367 - ai_service - ERROR - HTTP қатесі meta-llama/llama-3.1-8b-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:18,435 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:18,436 - ai_service - ERROR - HTTP қатесі google/gemma-2-9b-it:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:19,511 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:19,513 - ai_service - ERROR - HTTP қатесі microsoft/phi-3-mini-128k-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:20,853 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:20,855 - ai_service - ERROR - HTTP қатесі huggingfaceh4/zephyr-7b-beta:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:21,230 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 20:44:22,100 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:44:26,352 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:44:26,732 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-05-04 20:44:28,111 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:28,113 - ai_service - ERROR - HTTP қатесі mistralai/mistral-7b-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:29,204 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:29,205 - ai_service - ERROR - HTTP қатесі mistralai/mistral-7b-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:30,314 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:30,315 - ai_service - ERROR - HTTP қатесі meta-llama/llama-3.1-8b-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:31,472 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:31,473 - ai_service - ERROR - HTTP қатесі google/gemma-2-9b-it:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:32,567 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:32,568 - ai_service - ERROR - HTTP қатесі microsoft/phi-3-mini-128k-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:33,681 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:44:33,682 - ai_service - ERROR - HTTP қатесі huggingfaceh4/zephyr-7b-beta:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:44:34,076 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 20:44:36,436 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:46:37,785 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:46:37,788 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 20:46:40,093 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getMe "HTTP/1.1 200 OK"
+2026-05-04 20:46:40,094 - telegram.ext.Application - INFO - Application started
+2026-05-04 20:46:40,179 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/deleteWebhook "HTTP/1.1 200 OK"
+2026-05-04 20:46:50,442 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:46:55,777 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:46:56,166 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 20:47:03,202 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:47:08,218 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:47:08,677 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 20:47:11,819 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-04 20:47:11,821 - ai_service - WARNING - Rate limit: nousresearch/hermes-3-llama-3.1-405b:free, келесі модельге өту...
+2026-05-04 20:47:12,952 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:47:12,953 - ai_service - ERROR - HTTP қатесі mistralai/mistral-7b-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:47:14,129 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:47:14,130 - ai_service - ERROR - HTTP қатесі meta-llama/llama-3.1-8b-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:47:15,513 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:47:15,514 - ai_service - ERROR - HTTP қатесі google/gemma-2-9b-it:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:47:16,752 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:47:16,753 - ai_service - ERROR - HTTP қатесі microsoft/phi-3-mini-128k-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:47:17,885 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:47:17,886 - ai_service - ERROR - HTTP қатесі huggingfaceh4/zephyr-7b-beta:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 20:47:18,279 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 20:47:18,307 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:47:28,406 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:50:10,909 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:50:10,911 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 20:51:07,175 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:51:07,178 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 20:51:09,479 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getMe "HTTP/1.1 200 OK"
+2026-05-04 20:51:09,480 - telegram.ext.Application - INFO - Application started
+2026-05-04 20:51:09,569 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/deleteWebhook "HTTP/1.1 200 OK"
+2026-05-04 20:51:14,079 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:51:14,302 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 20:51:19,083 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:51:19,292 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-05-04 20:51:22,443 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-04 20:51:22,444 - ai_service - WARNING - ⚠️ nousresearch/hermes-3-llama-3.1-405b:free моделімен қате шықты: Client error '429 Too Many Requests' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-05-04 20:51:23,605 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:51:23,605 - ai_service - ERROR - ❌ 404 қатесі: google/gemma-2-9b-it:free моделі табылмады.
+2026-05-04 20:51:24,809 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:51:24,810 - ai_service - ERROR - ❌ 404 қатесі: meta-llama/llama-3.1-8b-instruct:free моделі табылмады.
+2026-05-04 20:51:25,980 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:51:25,981 - ai_service - ERROR - ❌ 404 қатесі: mistralai/mistral-7b-instruct:free моделі табылмады.
+2026-05-04 20:51:27,142 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:51:27,144 - ai_service - ERROR - ❌ 404 қатесі: microsoft/phi-3-mini-128k-instruct:free моделі табылмады.
+2026-05-04 20:51:28,271 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 20:51:28,272 - ai_service - ERROR - ❌ 404 қатесі: qwen/qwen-2-7b-instruct:free моделі табылмады.
+2026-05-04 20:51:29,166 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:51:29,207 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 20:51:37,381 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 20:51:37,381 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2026-05-04 20:51:37,382 - telegram.ext.Application - INFO - Application.stop() complete
+2026-05-04 20:55:07,867 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:57:59,118 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 20:57:59,122 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 20:58:00,790 - __main__ - INFO - 🚀 JARVIS іске қосылды!
+2026-05-04 21:00:26,317 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 21:00:26,319 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 21:00:28,159 - __main__ - INFO - 🚀 JARVIS іске қосылды!
+2026-05-04 21:01:34,223 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 21:01:34,225 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 21:01:35,922 - __main__ - INFO - 🚀 JARVIS іске қосылды!
+2026-05-04 21:01:36,360 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getMe "HTTP/1.1 200 OK"
+2026-05-04 21:01:36,448 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/deleteWebhook "HTTP/1.1 200 OK"
+2026-05-04 21:01:36,449 - telegram.ext.Application - INFO - Application started
+2026-05-04 21:01:44,244 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:01:44,633 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:01:50,730 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:01:53,850 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-04 21:01:53,851 - ai_service - WARNING - Rate limit: nousresearch/hermes-3-llama-3.1-405b:free, келесі модельге өту...
+2026-05-04 21:01:55,296 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-04 21:01:55,297 - ai_service - WARNING - Rate limit: nousresearch/hermes-3-llama-3.1-405b:freemeta-llama/llama-3.1-8b-instruct:free, келесі модельге өту...
+2026-05-04 21:01:56,343 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 21:01:56,344 - ai_service - ERROR - HTTP қатесі google/gemma-2-9b-it:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 21:01:57,474 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 21:01:57,475 - ai_service - ERROR - HTTP қатесі microsoft/phi-3-mini-128k-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 21:01:58,538 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 21:01:58,540 - ai_service - ERROR - HTTP қатесі huggingfaceh4/zephyr-7b-beta:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 21:01:58,926 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:02:03,061 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:02:13,152 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:02:23,239 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:02:33,329 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:02:43,416 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:02:53,503 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:03:03,590 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:03:13,678 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:03:23,764 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:03:33,853 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:03:43,939 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:03:50,531 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:03:50,910 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-05-04 21:03:51,140 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:03:51,625 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:03:55,377 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:03:55,590 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-05-04 21:03:55,808 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:03:56,384 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:03:58,771 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:03:58,972 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-05-04 21:03:58,973 - __main__ - ERROR - Exception:
+Traceback (most recent call last):
+  File "C:\Users\miras\Videos\files (3)\.venv\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\miras\Videos\files (3)\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\miras\Videos\files (3)\bot.py", line 190, in button_callback
+    await plan_command(update, context)
+  File "C:\Users\miras\Videos\files (3)\bot.py", line 131, in plan_command
+    await update.message.reply_text("⏳ Кестені талдап жатырмын...")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'reply_text'
+2026-05-04 21:04:08,860 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:04:16,639 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:04:18,440 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-04 21:04:18,441 - ai_service - WARNING - Rate limit: nousresearch/hermes-3-llama-3.1-405b:free, келесі модельге өту...
+2026-05-04 21:04:19,877 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-04 21:04:19,878 - ai_service - WARNING - Rate limit: nousresearch/hermes-3-llama-3.1-405b:freemeta-llama/llama-3.1-8b-instruct:free, келесі модельге өту...
+2026-05-04 21:04:20,920 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 21:04:20,922 - ai_service - ERROR - HTTP қатесі google/gemma-2-9b-it:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 21:04:21,997 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 21:04:21,998 - ai_service - ERROR - HTTP қатесі microsoft/phi-3-mini-128k-instruct:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 21:04:23,034 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-04 21:04:23,035 - ai_service - ERROR - HTTP қатесі huggingfaceh4/zephyr-7b-beta:free: Client error '404 Not Found' for url 'https://openrouter.ai/api/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-05-04 21:04:23,420 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:04:27,811 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:04:33,253 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:04:33,254 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2026-05-04 21:04:33,254 - telegram.ext.Application - INFO - Application.stop() complete
+2026-05-04 21:06:45,845 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-05-04 21:06:45,847 - calendar_service - INFO - ✅ Google Calendar қосылды
+2026-05-04 21:06:47,525 - __main__ - INFO - 🚀 JARVIS іске қосылды!
+2026-05-04 21:06:47,906 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getMe "HTTP/1.1 200 OK"
+2026-05-04 21:06:47,999 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/deleteWebhook "HTTP/1.1 200 OK"
+2026-05-04 21:06:48,001 - telegram.ext.Application - INFO - Application started
+2026-05-04 21:06:54,366 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:06:54,752 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-05-04 21:06:54,753 - __main__ - ERROR - Exception:
+Traceback (most recent call last):
+  File "C:\Users\miras\Videos\files (3)\.venv\Lib\site-packages\telegram\ext\_application.py", line 1335, in process_update
+    await coroutine
+  File "C:\Users\miras\Videos\files (3)\.venv\Lib\site-packages\telegram\ext\_handlers\basehandler.py", line 158, in handle_update
+    return await self.callback(update, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\miras\Videos\files (3)\bot.py", line 190, in button_callback
+    await plan_command(update, context)
+  File "C:\Users\miras\Videos\files (3)\bot.py", line 131, in plan_command
+    await update.message.reply_text("⏳ Кестені талдап жатырмын...")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'reply_text'
+2026-05-04 21:07:04,453 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:07:08,876 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:07:12,275 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 21:07:17,631 - ai_service - INFO - ✅ AI жауап берді (model: inclusionai/ling-2.6-1t:free)
+2026-05-04 21:07:18,049 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:07:21,035 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:07:31,119 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:07:38,613 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:07:40,777 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 21:07:42,937 - ai_service - INFO - ✅ AI жауап берді (model: inclusionai/ling-2.6-1t:free)
+2026-05-04 21:07:43,326 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:07:49,768 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:07:59,849 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:08:03,856 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:08:09,293 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-04 21:08:13,359 - ai_service - INFO - ✅ AI жауап берді (model: inclusionai/ling-2.6-1t:free)
+2026-05-04 21:08:13,735 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:08:15,045 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:08:24,653 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:08:25,049 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/answerCallbackQuery "HTTP/1.1 200 OK"
+2026-05-04 21:08:25,287 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:08:25,880 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/sendMessage "HTTP/1.1 200 OK"
+2026-05-04 21:08:34,736 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:08:44,815 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:08:54,897 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:09:04,981 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:09:15,063 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:09:25,144 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:09:35,227 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:09:45,317 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:09:55,398 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:10:05,480 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:10:15,569 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:10:25,648 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:10:35,733 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:10:45,822 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:10:55,907 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:11:05,996 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:11:16,079 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:11:26,163 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:11:36,245 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:11:46,339 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:11:56,422 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:12:06,509 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:12:16,793 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:12:26,883 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:12:36,963 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:12:47,042 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:12:57,122 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:13:07,203 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:13:17,286 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:13:27,422 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:13:37,600 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:13:47,772 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:13:57,890 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:14:07,985 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:14:18,076 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:14:28,157 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:14:38,242 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:14:48,324 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:14:58,404 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:15:08,504 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:15:18,596 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:15:28,679 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:15:38,808 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:15:48,889 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:15:58,973 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:16:09,080 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:16:19,167 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:16:29,253 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:16:39,334 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:16:49,415 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:16:59,495 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:17:09,589 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:17:19,675 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:17:29,766 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:17:39,847 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:17:49,936 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:18:00,029 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:18:10,110 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:18:20,197 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:18:30,298 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:18:40,380 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:18:50,464 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:19:00,547 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:19:10,630 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:19:20,716 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:19:30,801 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:19:40,881 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:19:50,962 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:20:01,050 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:20:11,134 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:20:21,218 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:20:31,303 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:20:41,384 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:20:51,467 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:21:01,564 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:21:11,647 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:21:21,729 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:21:31,822 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:21:41,903 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:21:51,984 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:22:02,065 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:22:12,161 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:22:22,495 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:22:32,602 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:22:42,682 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:22:52,769 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:23:02,851 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:23:12,931 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:23:23,016 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:23:33,346 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:23:43,526 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:23:53,609 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:24:03,703 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:24:13,788 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:24:23,871 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:24:33,954 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:24:44,039 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:24:54,122 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:25:04,209 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:25:14,292 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:25:24,377 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:25:34,465 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"
+2026-05-04 21:25:44,549 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8636980413:AAEVCnaH2rPGLhWT1a1WC5ewmdT8dCyF-tI/getUpdates "HTTP/1.1 200 OK"

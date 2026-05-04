@@ -1,0 +1,15 @@
+# JARVIS Bot — Python тәуелділіктері
+
+# Telegram Bot
+python-telegram-bot==21.6
+
+# HTTP клиент (OpenRouter үшін)
+httpx==0.27.2
+
+# Env файлды оқу
+python-dotenv==1.0.1
+
+# Google Calendar API
+google-api-python-client==2.149.0
+google-auth-httplib2==0.2.0
+google-auth-oauthlib==1.2.1
